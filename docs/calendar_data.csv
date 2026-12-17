@@ -1,30 +1,30 @@
 ﻿calendarId,title,body,recurrenceRule,start,end,category,location,backgroundColor,color,borderColor
-1,Class 1,,NA,2026-01-05 13:30:00,2026-01-05 16:20:00,time,FISH 213,#3A9AB2,white,NA
-1,Class 2,,NA,2026-01-12 13:30:00,2026-01-12 16:20:00,time,FISH 213,#3A9AB2,white,NA
-1,CLASS CANCELLED - MLK DAY,,NA,2026-01-19 13:30:00,2026-01-19 16:20:00,time,FISH 213,#3A9AB2,white,NA
-1,Class 3,,NA,2026-01-26 13:30:00,2026-01-26 16:20:00,time,FISH 213,#3A9AB2,white,NA
-1,Class 4,,NA,2026-02-02 13:30:00,2026-02-02 16:20:00,time,FISH 213,#3A9AB2,white,NA
-1,Class 5,,NA,2026-02-09 13:30:00,2026-02-09 16:20:00,time,FISH 213,#3A9AB2,white,NA
-1,CLASS CANCELLED - PRESIDENTS' DAY,,NA,2026-02-16 13:30:00,2026-02-16 16:20:00,time,FISH 213,#3A9AB2,white,NA
-1,Class 6,,NA,2026-02-23 13:30:00,2026-02-23 16:20:00,time,FISH 213,#3A9AB2,white,NA
-1,Class 7,,NA,2026-03-02 13:30:00,2026-03-02 16:20:00,time,FISH 213,#3A9AB2,white,NA
-1,Class 8,,NA,2026-03-09 13:30:00,2026-03-09 16:20:00,time,FISH 213,#3A9AB2,white,NA
-3,Assignment 1 due,,NA,2026-01-12 00:00:00,2026-01-12 00:00:00,allday,,#E79805,white,NA
-3,Assignment 2 due,,NA,2026-01-19 00:00:00,2026-01-19 00:00:00,allday,,#E79805,white,NA
-3,Assignment 3 due,,NA,2026-02-02 00:00:00,2026-02-02 00:00:00,allday,,#E79805,white,NA
-3,Assignment 4 due,,NA,2026-02-09 00:00:00,2026-02-09 00:00:00,allday,,#E79805,white,NA
-3,Assignment 5 due,,NA,2026-02-16 00:00:00,2026-02-16 00:00:00,allday,,#E79805,white,NA
-3,Assignment 6 due,,NA,2026-03-02 00:00:00,2026-03-02 00:00:00,allday,,#E79805,white,NA
-3,Assignment 7 due,,NA,2026-03-09 00:00:00,2026-03-09 00:00:00,allday,,#E79805,white,NA
-3,Assignment 8 due,,NA,2026-03-17 00:00:00,2026-03-17 00:00:00,allday,,#E79805,white,NA
-4,MLK Day,,NA,2026-01-19 00:00:00,2026-01-19 00:00:00,allday,,#F03801,white,NA
-4,President's Day,,NA,2026-02-16 00:00:00,2026-02-16 00:00:00,allday,,#F03801,white,NA
-4,Finals week,,NA,2026-03-16 00:00:00,2026-03-20 00:00:00,allday,,#F03801,white,NA
-1,"Introduction, time management, building a mentorship network, writing habits",,,2026-01-05 00:00:00,2026-01-09 00:00:00,allday,,#3A9AB2,white,NA
-1,"How to ask scientific questions, structuring a proposal, writing an abstract",,,2026-01-12 00:00:00,2026-01-16 00:00:00,allday,,#3A9AB2,white,NA
-1,"Manuscript structure, manuscript life cycle, authorship and contributions",,,2026-01-26 00:00:00,2026-01-30 00:00:00,allday,,#3A9AB2,white,NA
-1,"Choosing a journal, writing a cover letter, supplementary material, reproducibility",,,2026-02-02 00:00:00,2026-02-06 00:00:00,allday,,#3A9AB2,white,NA
-1,"Reviewing a manuscript or proposal, writing a response to reviewers",,,2026-02-09 00:00:00,2026-02-13 00:00:00,allday,,#3A9AB2,white,NA
-1,"Scientific presentations, web presence",,,2026-02-23 00:00:00,2026-02-27 00:00:00,allday,,#3A9AB2,white,NA
-1,"Practice proposal presentations, letters of rec, balance",,,2026-03-02 00:00:00,2026-03-06 00:00:00,allday,,#3A9AB2,white,NA
-1,Final proposal presentations,,,2026-03-09 00:00:00,2026-03-13 00:00:00,allday,,#3A9AB2,white,NA
+1,Class 1,,NA,2027-01-04 13:30:00,2027-01-04 16:20:00,time,FISH 213,#3A9AB2,white,NA
+1,Class 2,,NA,2027-01-11 13:30:00,2027-01-11 16:20:00,time,FISH 213,#3A9AB2,white,NA
+1,CLASS CANCELLED - MLK DAY,,NA,2027-01-18 13:30:00,2027-01-18 16:20:00,time,FISH 213,#3A9AB2,white,NA
+1,Class 3,,NA,2027-01-25 13:30:00,2027-01-25 16:20:00,time,FISH 213,#3A9AB2,white,NA
+1,Class 4,,NA,2027-02-01 13:30:00,2027-02-01 16:20:00,time,FISH 213,#3A9AB2,white,NA
+1,Class 5,,NA,2027-02-08 13:30:00,2027-02-08 16:20:00,time,FISH 213,#3A9AB2,white,NA
+1,CLASS CANCELLED - PRESIDENTS' DAY,,NA,2027-02-15 13:30:00,2027-02-15 16:20:00,time,FISH 213,#3A9AB2,white,NA
+1,Class 6,,NA,2027-02-22 13:30:00,2027-02-22 16:20:00,time,FISH 213,#3A9AB2,white,NA
+1,Class 7,,NA,2027-03-01 13:30:00,2027-03-01 16:20:00,time,FISH 213,#3A9AB2,white,NA
+1,Class 8,,NA,2027-03-08 13:30:00,2027-03-08 16:20:00,time,FISH 213,#3A9AB2,white,NA
+3,Assignment 1 due,,NA,2027-01-11 00:00:00,2027-01-11 00:00:00,allday,,#E79805,white,NA
+3,Assignment 2 due,,NA,2027-01-18 00:00:00,2027-01-18 00:00:00,allday,,#E79805,white,NA
+3,Assignment 3 due,,NA,2027-02-01 00:00:00,2027-02-01 00:00:00,allday,,#E79805,white,NA
+3,Assignment 4 due,,NA,2027-02-08 00:00:00,2027-02-08 00:00:00,allday,,#E79805,white,NA
+3,Assignment 5 due,,NA,2027-02-15 00:00:00,2027-02-15 00:00:00,allday,,#E79805,white,NA
+3,Assignment 6 due,,NA,2027-03-01 00:00:00,2027-03-01 00:00:00,allday,,#E79805,white,NA
+3,Assignment 7 due,,NA,2027-03-08 00:00:00,2027-03-08 00:00:00,allday,,#E79805,white,NA
+3,Assignment 8 due,,NA,2027-03-16 00:00:00,2027-03-16 00:00:00,allday,,#E79805,white,NA
+4,MLK Day,,NA,2027-01-18 00:00:00,2027-01-18 00:00:00,allday,,#F03801,white,NA
+4,President's Day,,NA,2027-02-15 00:00:00,2027-02-15 00:00:00,allday,,#F03801,white,NA
+4,Finals week,,NA,2027-03-15 00:00:00,2027-03-15 00:00:00,allday,,#F03801,white,NA
+1,"Introduction, time management, building a mentorship network, writing habits",,,2027-01-04 00:00:00,2027-01-04 00:00:00,allday,,#3A9AB2,white,NA
+1,"How to ask scientific questions, structuring a proposal, writing an abstract",,,2027-01-11 00:00:00,2027-01-11 00:00:00,allday,,#3A9AB2,white,NA
+1,"Manuscript structure, manuscript life cycle, authorship and contributions",,,2027-01-25 00:00:00,2027-01-25 00:00:00,allday,,#3A9AB2,white,NA
+1,"Choosing a journal, writing a cover letter, supplementary material, reproducibility",,,2027-02-01 00:00:00,2027-02-01 00:00:00,allday,,#3A9AB2,white,NA
+1,"Reviewing a manuscript or proposal, writing a response to reviewers",,,2027-02-08 00:00:00,2027-02-08 00:00:00,allday,,#3A9AB2,white,NA
+1,"Scientific presentations, web presence",,,2027-02-22 00:00:00,2027-02-22 00:00:00,allday,,#3A9AB2,white,NA
+1,"Practice proposal presentations, letters of rec, balance",,,2027-03-01 00:00:00,2027-03-01 00:00:00,allday,,#3A9AB2,white,NA
+1,Final proposal presentations,,,2027-03-08 00:00:00,2027-03-08 00:00:00,allday,,#3A9AB2,white,NA
