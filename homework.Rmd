@@ -90,25 +90,21 @@ Note that there will be no curve.
 
 # Assignments
 
-## Assignment 1: due 12 Jan 2026
+## Assignment 1: due 11 Jan 2027
 
-### Finding an interesting paper
+### Setting up a workflow that works for you
 
-**Task 1**
-Use some form of database search engine (or word of mouth) to find a scientific (focal) paper of interest that was published in 2019 or earlier. Provide the complete citation for the paper.
+You've now had some time to try out different strategies for organizing your time and to-do list. Everyone's optimal workflow will look different. Tell me what yours is going to be. Please use words, photos, and screenshots to answer the following questions:
 
-**Task 2**
-Write down 3 things you like about the paper and 3 things you would have done differently (e.g., less technical language, writing style, layout/organization, use of tables and figures, design of tables or figures).
-
-**Task 3**
-Provide the citations for 5 papers that your focal paper cited that you are interested in reading and learning more about.
-
-**Task 4**
-Provide the citations for 5 papers that cited your focal paper and that you are interested in reading and learning more about. (Note: if your focal paper has not yet been cited 5+ times, indicate as much and list all of those that have cited it.)
+* How will you keep track of your to-do list? 
+* How will you keep track of your time?
+* When does your brain work best? 
+* When and how will you schedule in chunks of time to make progress on the intellectually intensive tasks that are most important for your professional progress (e.g., writing your proposal)?
+* How will you ensure that other tasks don't intrude on your writing time?
 
 <br>
 
-## Assignment 2: due 19 Jan 2026
+## Assignment 2: due 18 Jan 2027
 
 ### Study design
 
@@ -158,14 +154,16 @@ Use whatever word processing application you prefer, then print the document as 
 
 <br>
 
-## Assignment 3: due 2 Feb 2026
+## Assignment 3: due 1 Feb 2027
 
-### Draft proposal introduction
+### First draft of the Introduction section of your proposal
 
 **Background**
+
 Your assignment this week is to draft the introduction and rationale for a research proposal based on your area of research. As we discussed in class, this is an important part of every proposal because it sets the stage by providing background information and justification for the proposed research (i.e., “Why is this topic important?”).
 
 **Instructions**
+
 Write a draft consisting of at least 3 paragraphs with the following general structure:
 
 - What is the problem/question and why is it important?
@@ -174,7 +172,8 @@ Write a draft consisting of at least 3 paragraphs with the following general str
 
 Make sure to cite all relevant references and include them in a section labeled “References”. If you are so inclined, and you think it would help communicate the ideas in your proposal, feel free to also include a figure or schematic (this is not required, though).
 
-**Submission**
+**Submitting your assignment**
+
 Use whatever word processing application you prefer, then print the document as a pdf and submit the pdf via Canvas.
 
 #### Rubric
@@ -186,106 +185,120 @@ Use whatever word processing application you prefer, then print the document as 
 
 <br>
 
-## Assignment 4: due 9 Feb 2026
+## Assignment 4: due 8 Feb 2027
 
-### Writing a cover letter
+### Peer review of your colleagues' Introduction sections
 
-**Instructions**
-Write a cover letter for a submission to a journal using the template below. Base your letter upon the paper you chose for Assignment 1, as though it were your own original manuscript. Alternatively, you may choose to base your letter upon a paper you are currently getting ready to submit.
+Your job as a peer reviewer is to help your colleague develop the strongest possible scientific argument for their proposed research. Read the Introduction critically, rather than simply accepting the author's assertions at face value.
 
-**Submission**
+As you read, consider the following questions:
+
+* Does the author provide the background I need to understand the proposed research?
+* What is the knowledge gap, and am I convinced that it is important to fill?
+* Does each step in the argument follow logically from the preceding one?
+* Are there unsupported claims, questionable assumptions, or alternative explanations that the author has overlooked?
+* Is the literature used to build a coherent scientific argument, or is the author simply summarizing previous studies?
+* By the end of the Introduction, am I convinced that the proposed research is worth doing?
+* What substantive changes would make this introduction more compelling?
+
+**Prioritize big-picture feedback over small-picture feedback.** You are welcome to point out issues with grammar, spelling, formatting, and word choice, but these comments will not contribute to your peer review grade. Comments on writing are valuable when they address clarity of reasoning or the communication of scientific ideas, rather than polish alone.
+
+**You will be graded on the quality, depth, and usefulness of your feedback,** not on the number of comments you make or the number of problems you identify. A strong review should help the author understand not only *what* needs improvement, but *why* and *how* it could be improved.
+
+**Submitting your assignment**
+
 Use whatever word processing application you prefer, then print the document as a pdf and submit the pdf via Canvas.
-
-**Letter template**
-[Editor’s First and Last Name], [Graduate Degree]
-[Editor’s title]
-[Journal Name]
-[Journal Address]
-[Submission Date: Month Day, Year]
-
-Dear Dr. [Editor’s last name]:
-
-[Paragraph 1: 2–3 sentences] Begin with a sentence that mentions the paper’s title and the journal to which you are submitting. Then include 1-2 sentences that summarize the study design, your research question, your major findings, and the conclusion.
-
-[Paragraph 2: 2–5 sentences] Describe the context that prompted your research and state why the paper will appeal to the journal’s readership. Include information that connects your submission to aspects of the journal’s Aim and Scope. Here are some tips:
-
-- Identify the journal audience and how they can use your research to expand their understanding of the topic
-- Include context about why this research question had to be addressed
-- Mention if the paper was prompted by prior research
-
-[Paragraph 3: 2-3 sentences] Briefly describe how the submission relates to prior works (especially any published previously by the same journal).
-
-[Paragraph 4: 1-3 sentence] Disclose whether or not any of the information in the paper has been published or presented elsewhere.
-
-[Paragraph 5: 1 sentence] Provide the names and justification for 3 potential reviewers. Take these from the authors of the previous papers you identified in HW #1.
-
-- [Name, institution, email, expertise]
-- [Name, institution, email, expertise]
-- [Name, institution, email, expertise]
-
-[Paragraph 6: 1 sentence] Claim any conflicts of interest or explicitly declare that there are none.
-
-Sincerely,
-
-[Your Name]
-
-Corresponding Author
-[Institution Title]
-[Institution/Affiliation Name]
-[Institution Address]
-[Your e-mail address]
-[Tel: (include relevant country/area code)]
 
 <br>
 
-## Assignment 5: due 16 Feb 2026
+#### Rubric
 
-### Reviewing a manuscript
+| Criterion | Expectations for full credit | Points |
+|:----------|:-----------------------------|:------:|
+| **Scientific content and context** | Critically evaluates whether the introduction provides sufficient background, identifies important gaps in knowledge, and establishes the scientific significance of the proposed research. Identifies missing or unnecessary content. | 4 |
+| **Logic and argument** | Evaluates the logical progression of ideas. Identifies gaps in reasoning, unsupported assumptions, inconsistencies, and places where connections between ideas need to be strengthened. | 4 |
+| **Rationale and justification** | Evaluates whether the author makes a compelling case for conducting the proposed research and whether the research questions and hypotheses follow logically from the background presented. | 4 |
+| **Support from the literature** | Evaluates whether claims are adequately supported by relevant literature. Identifies assertions that require additional evidence, opportunities for better integration of the literature, and potential omissions or misinterpretations. | 4 |
+| **Depth and constructiveness of feedback** | Provides specific, thoughtful, substantive, and actionable suggestions for improvement. Explains *why* changes are needed rather than simply identifying problems. Recognizes strengths as well as weaknesses. | 4 |
+| **Total** | | **20** |
+
+Each of the five criteria will be scored using the following scale:
+
+| Score | Description |
+|:-----:|:------------|
+| **4** | Thorough, perceptive, and critical evaluation, with specific and well-reasoned feedback. |
+| **3** | Thoughtful evaluation that addresses most important issues but could be more thorough or specific. |
+| **2** | Some substantive evaluation, but feedback is superficial, incomplete, or overly general. |
+| **1** | Minimal critical engagement; feedback consists primarily of praise, summary, or minor editorial suggestions. |
+| **0** | Criterion not addressed. |
+
+<br>
+
+## Assignment 5: due 15 Feb 2027
+
+### First draft of the Methods section of your proposal
 
 #### Instructions
 
-Riding the momentum of our proposal review of four parasite projects, let's continue our peer review exercises by examining a parasite paper! For this assignment, you will write a peer review of the preprint article by Mastick et al. titled, "Widespread parasite infections in living resident killer whales in the Northeast Pacific Ocean", which has been posted to the bioRxiv preprint server and which you can download [here](https://doi.org/10.1101/2024.07.10.602791). As you write this peer review, imagine that you are reviewing it for a general ecology journal. Bonus: the first author received her PhD from SAFS in 2023, and this paper is a good example of what a SAFS dissertation chapter looks like.
+The purpose of a proposal's Methods section is to convince your reader that you have developed a scientifically rigorous and feasible approach to answering your MS thesis or PhD dissertation research. Your Methods section should do more than describe what you intend to do; it should demonstrate that you have thought carefully about **why** you are doing it that way. For this assignment, you may choose just one study / experiment to describe, even if your final thesis or dissertation will include many. Please consult the [examples posted on this website](https://wood-lab.github.io/fish_521/references.html) to see the level of detail that will ultimately be expected.
 
-Your review should follow the template provided below.
+As you develop your Methods section, consider the following questions:
 
-#### Submission
+- Will the proposed research generate the data necessary to answer my research questions?
+- Can I explicitly connect each component of my research design to a research objective, question, or hypothesis?
+- Have I provided sufficient detail about what I will sample or measure, where, when, how, and how often?
+- What is my unit of replication? Is my level of replication sufficient to address my research questions?
+- Have I considered appropriate controls, sources of bias, confounding variables, and non-independence, where relevant?
+- Have I explained how I will analyze my data and how those analyses will allow me to address my research questions or test my hypotheses?
+- Have I justified my major methodological decisions, drawing on the published literature where appropriate?
+- What assumptions underlie my proposed approach? Are those assumptions reasonable?
+- What are the limitations of my approach, and how might they influence the interpretation of my results?
+- Is the proposed research feasible within the time and resources available for my thesis or dissertation?
+- Could another researcher read my methods section and understand exactly what I intend to do?
+
+**Prioritize scientific substance over polish.** At this stage, I am much more interested in the quality of your research design and the reasoning behind your methodological decisions than in the elegance of your prose.
+
+**Do not confuse description with justification.** Telling your reader what you intend to do is necessary but not sufficient. For consequential methodological decisions, you should also explain **why** your chosen approach is appropriate.
+
+I recognize that your research plans may still be evolving. You are not expected to have resolved every methodological detail at this stage. However, where decisions remain unresolved, identify them explicitly, describe the alternatives you are considering, and explain how you intend to decide among them. Uncertainty is acceptable; unexamined uncertainty is not.
+
+**You will be graded on the quality, rigor, completeness, and justification of your proposed methods**, rather than on grammar, spelling, formatting, or stylistic polish.
+
+**Submitting your assignment**
 
 Use whatever word processing application you prefer, then print the document as a pdf and submit the pdf via Canvas.
 
-#### Review template
+<br>
 
-**Comments to the editor (These are confidential and will not be seen by the authors.)**
+#### Rubric
 
-This is an opportunity to place your comments or major concerns into context. This section should be brief (1 paragraph).
+| Criterion | Expectations for full credit | Points |
+|:----------|:-----------------------------|:------:|
+| **Alignment with research objectives** | The proposed methods directly address the research questions, objectives, and/or hypotheses established in the introduction. There is a clear connection between the data to be collected, the analyses to be conducted, and the conclusions the researcher hopes to draw. | 4 |
+| **Research design and scientific rigor** | The research design is appropriate and scientifically defensible. Adequate consideration is given to sampling design, replication, controls, independence, potential sources of bias, and confounding variables, as applicable. | 4 |
+| **Methodological detail and reproducibility** | Data collection, experimental procedures, and analytical methods are described in sufficient detail for another researcher to understand, evaluate, and ultimately replicate the proposed work. | 4 |
+| **Justification and support from the literature** | Important methodological choices are explicitly justified and supported by relevant literature where appropriate. The author demonstrates an understanding of why the selected methods are appropriate for the research objectives. | 4 |
+| **Feasibility and limitations** | The proposed research is realistic given available time, resources, data, and logistical constraints. Important methodological limitations are acknowledged, and reasonable strategies for addressing them are identified. | 4 |
+| **Total** | | **20** |
 
+Each of the five criteria will be scored using the following scale:
 
-**General comments (These comments go directly to the authors.)**
-
-I typically begin this section with a one paragraph summary of what I thought the paper was about and then I highlight major findings/conclusions.
-
-I then write 1-4 paragraphs that synthesize the most critical aspects of the quality of the science (either positive or negative) that you think should influence the manuscript decision. I also add big-picture suggestions for improving the manuscript, such as
-
-- **Scientific quality:** soundness of results and analysis, novelty, support of conclusions, and cohesiveness of argument
-- **Writing and presentation:** organization and flow of manuscript, writing style, quality of figures and tables, clarity in message, length relative to information content
-
-
-**Specific comments (These comments go directly to the authors.)**
-
-These are meant to highlight specific issues/problems you have with background, analyses, interpretation, etc. I prefer to reference these by page/line number, if/when possible. For example,
-
-L111: Please clarify what you mean by blah.
-
-L222: Here you mention X samples, but on line 200 you said it was Y samples. Which statement is correct?
-
-L333: There is a citation here for Smith (2020), but that reference does not appear in the literature cited section.
+| Score | Description |
+|:-----:|:------------|
+| **4** | Thorough, scientifically rigorous, and well-justified. Demonstrates careful consideration of methodological choices and their implications. |
+| **3** | Generally sound and well developed, but some details, justification, or consideration of methodological issues are missing. |
+| **2** | Partially developed, with substantial gaps in detail, justification, or scientific reasoning. |
+| **1** | Minimally developed, with major omissions or fundamental methodological problems. |
+| **0** | Criterion not addressed. |
 
 <br>
 
-## Assignment 6: due 2 Mar 2026
+## Assignment 6: due 1 Mar 2027
 
 ### Practice proposal presentation
 
 **Background**
+
 Your assignment this week is to give a **practice version** your proposal presentation in class. Your presentation should be 12 minutes long (leaving 3 minutes for questions), and should cover the following elements:
 
 - Background and rationale for your proposed research
@@ -294,29 +307,46 @@ Your assignment this week is to give a **practice version** your proposal presen
 - Anticipated results
 - Implications (intellectual merit)
 
-**Evaluation rubric**
-This version of the presentation will not be graded (although you must complete it to pass the class). Instead, this week you will receive feedback from Chelsea and your classmates to improve the presentation. You will be graded on the final version of the presentation, which will be given next week. The quality of your presentation will be evaluated based on the following criteria:
+The objective of this assignment is to get feedback on your proposal - **it will therefore not be scored**. If you give a practice proposal presentation, you will receive full credit for the assignment. Your final proposal presentation (next week) will be scored.
 
-- Title slide with name, affiliation, and contact info
-- Acknowledgment of collaborators and funders
-- Layout/design of the slides (e.g., good color contrast, appropriate font size)
-- Speaking clearly and addressing the audience rather than the computer or slides
-- Presenting the background and clear rationale for the study
-- Brief explanation of the methods or approach
-- Highlighting expected results and any potential difficulties
-- Brief comment(s) on the implications of the research
-- Appropriate ending
+Remember: a proposal presentation should convince an audience of scientists that you have identified an important research question and developed a rigorous, feasible approach to answering it. Your audience should leave your presentation understanding not only what you intend to do, but why it is worth doing and why your approach is appropriate.
 
-**Presentation upload**
+Think of your presentation as a scientific argument, rather than a verbal summary of your written proposal. Every component of your presentation should contribute to that argument.
+
+As you prepare your presentation, consider the following questions:
+
+- Have I provided enough background for someone outside my immediate research area to understand my proposed research?
+- Have I clearly identified a gap in our scientific understanding and explained why it matters?
+- Have I drawn on the published literature to build a compelling argument for my research?
+- Do my research questions, objectives, and hypotheses emerge naturally from the background I have presented?
+- Have I convinced my audience that my proposed methods will allow me to answer my research questions?
+- Have I explained the reasoning behind my major methodological choices?
+- Have I communicated how I will analyze and interpret the data I collect?
+- Have I considered the limitations, assumptions, and feasibility of my proposed research?
+- Does my presentation tell a coherent scientific story, or does it feel like a collection of loosely connected slides?
+- Do my figures and diagrams help the audience understand my research?
+- Have I allocated my presentation time appropriately across the different components of my proposal?
+- Am I prepared to explain and defend my scientific and methodological decisions?
+
+**Prioritize scientific substance over presentation polish.** I am much more interested in the quality of your scientific reasoning and research design than in the aesthetic sophistication of your slides or the smoothness of your delivery. Visual aids should serve a scientific purpose, rather than simply making your presentation look attractive.
+
+**Take intellectual ownership of your research.** You should be able to explain the rationale behind your proposed research and defend your methodological choices. This does not mean that you need to have an answer to every question. Recognizing the limits of your knowledge, acknowledging uncertainty, and thinking critically about alternative approaches are important parts of being a scientist.
+
+**Treat the question-and-answer period as an opportunity, not an obstacle.** The purpose of this practice presentation is to identify weaknesses, resolve uncertainties, and improve your research plan before your actual proposal presentation. You are not expected to defend every aspect of your proposal at all costs. A willingness to reconsider your approach in light of thoughtful criticism is a strength, not a weakness.
+
+**Submitting your assignment**
+
 Please note that due to our tight time frame in class, you are required to upload your presentation ahead of class time (see Canvas). Also note that presentations will only be accepted in either presentation (.ppt, .pptx) or pdf (.pdf) formats. If you use an .html format (eg, ioslides, Xaringan), you will need to print your slide deck to a .pdf format using your browser’s print function.
 
 <br>
 
-## Assignment 7: due 9 Mar 2026
+
+## Assignment 7: due 8 Mar 2027
 
 ### Formal proposal presentation
 
 **Background**
+
 Your assignment this week is to give a **formal version** your proposal presentation in class, for a grade. Your presentation should be 12 minutes long (leaving 3 minutes for questions), and should cover the following elements:
 
 - Background and rationale for your proposed research
@@ -325,51 +355,95 @@ Your assignment this week is to give a **formal version** your proposal presenta
 - Anticipated results
 - Implications (intellectual merit)
 
-**Evaluation rubric**
-This version of the presentation **will** be graded. The quality of your presentation will be evaluated based on the following criteria:
+**You will be graded on the scientific substance of your presentation, the strength of your argument, the clarity of your communication, and your engagement with questions and feedback.** You will not be penalized for nervousness, minor verbal stumbles, or a lack of aesthetic polish.
 
-- Title slide with name, affiliation, and contact info
-- Acknowledgment of collaborators and funders
-- Layout/design of the slides (e.g., good color contrast, appropriate font size)
-- Speaking clearly and addressing the audience rather than the computer or slides
-- Presenting the background and clear rationale for the study
-- Brief explanation of the methods or approach
-- Highlighting expected results and any potential difficulties
-- Brief comment(s) on the implications of the research
-- Appropriate ending
+**Submitting your assignment**
 
-**Presentation upload**
+Use whatever word processing application you prefer, then print the document as a pdf and submit the pdf via Canvas.
 Please note that due to our tight time frame in class, you are required to upload your presentation ahead of class time (see Canvas). Also note that presentations will only be accepted in either presentation (.ppt, .pptx) or pdf (.pdf) formats. If you use an .html format (eg, ioslides, Xaringan), you will need to print your slide deck to a .pdf format using your browser’s print function.
 
 <br>
 
-## Assignment 8: due 17 Mar 2026
+#### Rubric
+
+| Criterion | Expectations for full credit | Points |
+|:----------|:-----------------------------|:------:|
+| **Scientific background and significance** | Provides sufficient background for the audience to understand the proposed research. Clearly identifies the knowledge gap and makes a compelling, literature-supported case for the scientific significance of the research. | 4 |
+| **Research objectives and rationale** | Clearly articulates research objectives, questions, and/or hypotheses. Demonstrates how these emerge logically from the scientific background and addresses why the proposed research is worth conducting. | 4 |
+| **Research design and methods** | Communicates a scientifically rigorous, appropriate, and feasible research plan. Explains and justifies major methodological choices and demonstrates how the proposed data collection and analyses will address the research objectives. | 4 |
+| **Organization and scientific communication** | Presents ideas in a logical, coherent sequence that is accessible to an academic audience outside the presenter's immediate area of expertise. Uses figures, diagrams, and other visual aids effectively to communicate scientific concepts. Makes effective use of the allotted presentation time. | 4 |
+| **Engagement with questions and feedback** | Demonstrates intellectual ownership of the proposed research through thoughtful responses to questions. Explains the reasoning behind scientific and methodological decisions, acknowledges limitations and uncertainties, and engages constructively with suggestions. | 4 |
+| **Total** | | **20** |
+
+Each of the five criteria will be scored using the following scale:
+
+| Score | Description |
+|:-----:|:------------|
+| **4** | Clear, compelling, and scientifically rigorous. Demonstrates a thorough understanding of the proposed research and the reasoning behind it. |
+| **3** | Generally clear and scientifically sound, but some aspects require further development, explanation, or justification. |
+| **2** | Demonstrates partial understanding or preparation, with substantial gaps in scientific content, reasoning, or communication. |
+| **1** | Minimally developed, with major omissions or fundamental problems in scientific reasoning or communication. |
+| **0** | Criterion not addressed. |
+
+<br>
+
+## Assignment 8: due 16 Mar 2027
 
 ### Final proposal
 
-**Background**
-Your final assignment for the course is to complete a full draft of a research proposal, building on the introductory material you wrote for Assignment 3. Some of you do not yet have fully formed research projects, so please do the best you can at this point, just as you did with your presentation. Chelsea will be looking for well-formed ideas, rationale, and methods, as well as improvement in your writing from your first draft.
+**Guidance**
 
-**Instructions**
-Write a full draft of your research proposal with the following general structure that addresses the questions within each section. In addition, if you think it would help communicate the ideas in your proposal, feel free to also include 1-2 figures or schematics with appropriate captions (this is not required, though).
+Your final proposal should represent the culmination of the work you have done throughout this quarter. It is an opportunity to synthesize what you have learned through drafting, peer review, class discussions, and your practice proposal presentation into a coherent and compelling research plan.
 
-**Background and rationale (2-3 paragraphs)** - What is the problem/question and why is it important? What do we know and what is lacking in our understanding?
+As you revise and assemble your proposal, consider the following questions:
 
-**Objectives (1 paragraph)** - What are your objectives and specific hypotheses/questions?
+- Have I made a compelling, literature-supported case for conducting this research?
+- Is there a clear thread of logic connecting my background and rationale to my objectives, methods, and anticipated outcomes?
+- Have I justified my scientific and methodological decisions rather than simply describing them?
+- Have I explained what we stand to learn from this research, regardless of whether my hypotheses are supported?
+- Have I articulated the significance of my research beyond my particular study organism, system, or location?
+- Are my proposed broader impacts specific, meaningful, and realistic?
+- Have I thoughtfully considered and addressed the feedback I received throughout the quarter?
+- Is this proposal substantially stronger than the material I produced earlier in the quarter?
 
-**Approach (2-3 paragraphs)** - What materials, data, and methods will you use to address the questions?
+**Think of your proposal as a single scientific argument, rather than a collection of independent sections.** Each section should build on what came before it and contribute to the overall case for conducting your research.
 
-**Expectations (1-2 paragraphs)** - What do you hope/expect to learn/discover?
+**Demonstrate meaningful revision.** I am looking for more than corrections to grammar, spelling, or sentence structure. Meaningful revision might involve strengthening your rationale, reorganizing your argument, incorporating additional literature, refining your research questions, reconsidering your methodological choices, or more clearly articulating the significance of your research. You are not obligated to implement every suggestion you received, but your revisions should reflect thoughtful consideration of that feedback.
 
-**Intellectual merit (1-2 paragraphs)** - What are the implications of your proposed research for the larger scientific commmunity?
+**Distinguish intellectual merit from broader impacts.** Intellectual merit concerns the potential of your research to advance scientific knowledge. Broader impacts concern the potential of your research to benefit society. Be specific about both, and avoid overstating the potential contributions of your work.
 
-**Broader impacts (1-2 paragraphs)** - What is the potential for the proposed activity to benefit society or advance desired societal outcomes? To what extent does your proposed research explore creative, original or potentially transformative concepts?
+**Be thoughtful about uncertainty.** I recognize that some of you are at an early stage in developing your thesis or dissertation research. You are not expected to have resolved every aspect of your research plan. However, you should demonstrate that you understand the important outstanding questions, have considered your options, and have a reasonable plan for moving forward. You will not be penalized simply for being at an earlier stage of research development.
 
-**References** - Make sure to cite all relevant references and include them in a section labeled “References”. Format your references using some form of (Author(s) Year) or Author(s) (Year) style rather than superscripted numbers or letters.
+**Prioritize scientific substance over stylistic polish.** Although clear and effective scientific writing is an important goal of this course, your grade will primarily reflect the quality of your ideas, the strength of your scientific reasoning, the rigor of your proposed research, and the extent to which you have developed as a scientific writer over the quarter.
 
-**Submission**
+**Submitting your assignment**
+
 Use whatever word processing application you prefer, then print the document as a pdf and submit the pdf via Canvas.
 
+<br>
+
+#### Rubric
+
+| Criterion | Expectations for full credit | Points |
+|:----------|:-----------------------------|:------:|
+| **Background and rationale** | Provides sufficient scientific context, identifies a meaningful gap in knowledge, and builds a compelling, logically structured argument for the proposed research. Synthesizes relevant literature rather than simply summarizing previous studies. Scientific claims are adequately supported by citations. | 4 |
+| **Objectives and expectations** | Clearly articulates specific research objectives, questions, and/or hypotheses that emerge logically from the background and rationale. Identifies anticipated outcomes and explains what could be learned from the research, including the implications of alternative outcomes where appropriate. | 3 |
+| **Approach and scientific rigor** | Describes a scientifically rigorous, appropriate, and feasible approach to addressing the research objectives. Provides sufficient methodological detail, justifies major methodological choices, and explains how the proposed data collection and analyses will address the research questions. Demonstrates awareness of important assumptions and limitations. | 4 |
+| **Intellectual merit** | Clearly articulates how the proposed research will advance scientific understanding beyond the immediate study system or research question. Identifies specific contributions to the field and explains their significance rather than relying on generic assertions of scientific importance. | 2 |
+| **Broader impacts** | Identifies specific, meaningful, and realistic ways in which the proposed research could benefit society or advance desired societal outcomes. Explains the connections between the proposed research and these outcomes rather than simply asserting that the research will be beneficial. | 2 |
+| **Integration and coherence** | Presents a cohesive proposal in which the background, objectives, approach, expectations, intellectual merit, and broader impacts are logically connected and mutually reinforcing. Maintains a clear scientific argument throughout the document. | 2 |
+| **Revision and improvement** | Demonstrates meaningful improvement relative to earlier drafts. Thoughtfully addresses feedback received throughout the quarter and demonstrates development in scientific reasoning, research design, argumentation, and written communication. | 3 |
+| **Total** | | **20** |
+
+Each criterion will be evaluated using the following scale, with points awarded in proportion to the maximum available for that criterion.
+
+| Performance | Description | 4-point criterion | 3-point criterion | 2-point criterion |
+|:------------|:------------|:-----------------:|:-----------------:|:-----------------:|
+| **Excellent** | Thorough, compelling, scientifically rigorous, and well justified. Demonstrates thoughtful engagement with the proposed research. | 4 | 3 | 2 |
+| **Good** | Generally strong and scientifically sound, but some aspects require further development, explanation, or justification. | 3 | 2.25 | 1.5 |
+| **Developing** | Partially developed, with substantial gaps in scientific content, reasoning, justification, or communication. | 2 | 1.5 | 1 |
+| **Insufficient** | Minimally developed, with major omissions or fundamental problems in scientific reasoning. | 1 | 0.75 | 0.5 |
+| **Absent** | Criterion not addressed. | 0 | 0 | 0 |
 <br>
 
 <center>*This site was last updated at `r format(Sys.time(), "%H:%M")` on `r format(Sys.Date(), "%d %b %Y")`*</center>

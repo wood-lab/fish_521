@@ -13,10 +13,9 @@ output:
 
 #
 
-This course is taught in an active-learning format, which means that students are responsible for reading or watching all of the materials below **before** the corresponding class. In active learning courses, students are involved in
-discussion, writing, problem-solving, and higher-order thinking during class time. The active learning activities that are planned for each class are shown below.
+This course is taught in an active-learning format, where students are involved in discussion, writing, problem-solving, and higher-order thinking during class time. This means that students are responsible for reading or watching all of the materials below **before** the corresponding class. This **includes the slides** that will be presented in class; since we want to use our valuable time together for things that require face-to-face communication, you will be responsible for reviewing the slides before class and asking for clarification on any topic in class.
 
-**Make sure to read, watch, or listen to all content on each tab before the corresponding class!**
+**In short: Make sure to read, watch, or listen to all content on each tab before the corresponding class!**
 
 If you are a FISH 521 student, this website will be your resource for all course content, but we will use Canvas for announcements, submitting assignments, and keeping track of grades.
 
@@ -144,42 +143,7 @@ If you are a FISH 521 student, this website will be your resource for all course
 <br>
 
 
-## Class 4: Publishing a manuscript
-
-**Topics to be covered:**
-
-* Choosing a journal and author guidelines
-* Writing a cover letter
-* Supplementary material
-* Reproducibility
-
-**Required readings:** 
-
-* [How to write a cover letter](https://wood-lab.github.io/fish_521/references/cover_letter_template.pdf)
-* [How to recognize a predatory journal](https://wood-lab.github.io/fish_521/references/Oviedo-Garcia_2021.pdf)
-* [Bookmark this list of predatory journals](https://beallslist.net)
-* [Good enough practices in scientific computing](https://wood-lab.github.io/fish_521/references/Wilson_et_al._2017.pdf)
-* [BES guide to reproducible code](https://wood-lab.github.io/fish_521/references/BES_guide_to_reproducible_code.pdf)
-* [Packaging data analytical work reproducibly using R](https://wood-lab.github.io/fish_521/references/Marwick_etal_2018_research_compendia.pdf)
-
-**Required videos:** 
-
-* [Choosing a journal for your manuscript](https://youtu.be/VUobJuDxJio?si=nO-pUKNmSeaUNPV7)
-* [Writing the cover letter for your manuscript](https://youtu.be/52OyqlGrUhE?si=3y3VqAbfazAbvoxv)
-* [What goes into supplementary material?](https://youtu.be/ytmWAfobmAc?si=YN4nXxdI-odOJIcQ)
-* [Reproducibility](https://youtu.be/N0fu3hbhN8k?si=geTzW_k9VoE7tnUF)
-* [How to deal with manuscript rejections](https://www.youtube.com/watch?v=ZpZNTEHVmdw)
-* [Revising a paper after peer review](https://youtu.be/j-px82MMmA4?si=5yWZMWdVYk-xBlOD)
-* [How to revise and resubmit in no time](https://members.ncfdd.org/hhchapter6)
-
-**In-class activity:** 
-
-* [In-class presentation](lectures/week_05/lec_04_manuscripts_2.html)
-
-<br>
-
-
-## Class 5: Reviewing a manuscript
+## Class 4: Peer review
 
 **Topics to be covered:**
 
@@ -214,6 +178,40 @@ Within each pair of proposals, one was funded and one was not. Your job is to pr
 
 * [In-class presentation](lectures/week_06/lec_05_reviewing.html)
 * Mock NSF review panel
+
+<br>
+
+## Class 5: Publishing a manuscript
+
+**Topics to be covered:**
+
+* Choosing a journal and author guidelines
+* Writing a cover letter
+* Supplementary material
+* Reproducibility
+
+**Required readings:** 
+
+* [How to write a cover letter](https://wood-lab.github.io/fish_521/references/cover_letter_template.pdf)
+* [How to recognize a predatory journal](https://wood-lab.github.io/fish_521/references/Oviedo-Garcia_2021.pdf)
+* [Bookmark this list of predatory journals](https://beallslist.net)
+* [Good enough practices in scientific computing](https://wood-lab.github.io/fish_521/references/Wilson_et_al._2017.pdf)
+* [BES guide to reproducible code](https://wood-lab.github.io/fish_521/references/BES_guide_to_reproducible_code.pdf)
+* [Packaging data analytical work reproducibly using R](https://wood-lab.github.io/fish_521/references/Marwick_etal_2018_research_compendia.pdf)
+
+**Required videos:** 
+
+* [Choosing a journal for your manuscript](https://youtu.be/VUobJuDxJio?si=nO-pUKNmSeaUNPV7)
+* [Writing the cover letter for your manuscript](https://youtu.be/52OyqlGrUhE?si=3y3VqAbfazAbvoxv)
+* [What goes into supplementary material?](https://youtu.be/ytmWAfobmAc?si=YN4nXxdI-odOJIcQ)
+* [Reproducibility](https://youtu.be/N0fu3hbhN8k?si=geTzW_k9VoE7tnUF)
+* [How to deal with manuscript rejections](https://www.youtube.com/watch?v=ZpZNTEHVmdw)
+* [Revising a paper after peer review](https://youtu.be/j-px82MMmA4?si=5yWZMWdVYk-xBlOD)
+* [How to revise and resubmit in no time](https://members.ncfdd.org/hhchapter6)
+
+**In-class activity:** 
+
+* [In-class presentation](lectures/week_05/lec_04_manuscripts_2.html)
 
 <br>
 
